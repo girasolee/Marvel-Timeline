@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Marvel-Timeline/static/css/main.ba6aca67.css",
+    "main.js": "/Marvel-Timeline/static/js/main.6134f13f.js",
+    "static/js/453.b31620f7.chunk.js": "/Marvel-Timeline/static/js/453.b31620f7.chunk.js",
+    "index.html": "/Marvel-Timeline/index.html",
+    "main.ba6aca67.css.map": "/Marvel-Timeline/static/css/main.ba6aca67.css.map",
+    "main.6134f13f.js.map": "/Marvel-Timeline/static/js/main.6134f13f.js.map",
+    "453.b31620f7.chunk.js.map": "/Marvel-Timeline/static/js/453.b31620f7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ba6aca67.css",
+    "static/js/main.6134f13f.js"
+  ]
+}

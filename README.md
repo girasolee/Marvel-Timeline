@@ -1,3 +1,17 @@
+#Marvel Timeline è un progetto web sviluppato in React che consente di esplorare l’intero Marvel Cinematic Universe (MCU) attraverso tre timeline interattive:
+
+🕰️ Ordine di uscita – Tutti i film dal 2008 a oggi, in ordine di pubblicazione.
+
+📅 Ordine cronologico – La sequenza degli eventi secondo l’universo narrativo.
+
+🎬 Serie TV – Tutte le serie Marvel collegate al MCU.
+
+🖼️ Gallery – Una pagina visiva con tutte le locandine, ognuna cliccabile con popup informativo.
+
+Il sito presenta uno stile grafico personalizzato, con una navbar intuitiva, poster interattivi e un look ispirato all’estetica Marvel.
+
+🛠️ Tecnologie: React, CSS3, React Router.
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).

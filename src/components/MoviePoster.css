@@ -1,0 +1,36 @@
+.poster {
+  position: relative;
+  margin-right: 1rem;
+  transition: transform 0.3s ease;
+}
+
+.poster img {
+  height: 300px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease;
+}
+
+.poster:hover {
+  transform: scale(1.05);
+  z-index: 1;
+}
+
+.tooltip {
+  display: none;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 250px;
+  background: rgba(0, 0, 0, 0.85);
+  color: white;
+  padding: 1rem;
+  border-radius: 8px;
+  z-index: 2;
+  font-size: 0.9rem;
+  pointer-events: none;
+}
+
+.poster:hover .tooltip {
+  display: block;
+}

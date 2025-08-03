@@ -1,0 +1,35 @@
+.gallery-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1rem;
+  justify-items: center;
+  padding: 1rem 0;
+}
+
+.movie-details {
+  margin-top: 2rem;
+  background-color: rgba(0, 0, 0, 0.75);
+  padding: 1.5rem;
+  border-radius: 10px;
+  color: white;
+}
+.page-title {
+  font-size: 2.5rem;
+  text-align: center;
+  margin: 2rem 0 1rem;
+  color: #ffcc00;
+  text-shadow: 2px 2px 5px #aa0000;
+  font-weight: bold;
+  letter-spacing: 1px;
+  position: relative;
+}
+
+.page-title.with-underline::after {
+  content: "";
+  display: block;
+  width: 120px;
+  height: 4px;
+  margin: 0.5rem auto 0;
+  background: linear-gradient(to right, #ffcc00, #aa0000, #ffcc00);
+  border-radius: 2px;
+}

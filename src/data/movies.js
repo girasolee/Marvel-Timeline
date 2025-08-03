@@ -6,7 +6,7 @@ const movies = [
     phase: 1,
     saga: "Infinity Saga",
     type: "movie",
-    posterUrl: "/posters/ironman.png",
+     posterUrl: `${process.env.PUBLIC_URL}/posters/ironman.png`,
     plot: "Tony Stark, miliardario geniale, viene rapito da terroristi in Afghanistan. Costruisce un’armatura hi‑tech e decide di proteggere il mondo come Iron Man"
   },
   {
@@ -16,7 +16,7 @@ const movies = [
     phase: 1,
     saga: "Infinity Saga",
     type: "movie",
-    posterUrl: "/posters/incredibile_hulk.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/incredibile_hulk.jpg`,
     plot: "Bruce Banner cerca una cura per la sua trasformazione in gigante verde mentre affronta il generale Ross e il mostro Abominio"
   },
   {
@@ -26,7 +26,7 @@ const movies = [
     phase: 1,
     saga: "Infinity Saga",
     type: "movie",
-    posterUrl: "/posters/ironman_2.jpg",
+     posterUrl: `${process.env.PUBLIC_URL}/posters/ironman_2.jpg`,
     plot: "Tony affronta l'avvelenamento del suo reattore Arc, lotta contro un rivale industriale e costruisce un nuovo alleato"
   },
   {
@@ -36,7 +36,7 @@ const movies = [
     phase: 1,
     saga: "Infinity Saga",
     type: "movie",
-    posterUrl: "/posters/thor.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/thor.jpg`,
     plot: "Il dio del tuono viene diseredato da Asgard e impara l’umiltà mentre affronta il fratello Loki"
   },
   {
@@ -46,7 +46,7 @@ const movies = [
     phase: 1,
     saga: "Infinity Saga",
     type: "movie",
-    posterUrl: "/posters/capitanamerica_ilprimovendicatore.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/capitanamerica_ilprimovendicatore.jpg`,
     plot: "Steve Rogers, trasformato in supersoldato nella Seconda Guerra Mondiale, combatte Hydra e diventa simbolo patriottico"
   },
   {
@@ -56,7 +56,7 @@ const movies = [
     phase: 1,
     saga: "Infinity Saga",
     type: "movie",
-    posterUrl: "/posters/the_avengers.png",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/the_avengers.png`,
     plot: "I supereroi insieme sfidano Loki e la sua armata aliena per salvare New York"
   },
   {
@@ -66,7 +66,7 @@ const movies = [
     phase: 2,
     saga: "Infinity Saga",
     type: "movie",
-    posterUrl: "/posters/ironman_3.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/ironman_3.jpg`,
     plot: "Tony affronta disturbo post-traumatico e un terrorista noto come il Mandarino"
   },
   {
@@ -76,7 +76,7 @@ const movies = [
     phase: 2,
     saga: "Infinity Saga",
     type: "movie",
-    posterUrl: "/posters/thor_thedarkworld.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/thor_thedarkworld.jpg`,
     plot: "Thor deve salvare la Terra da un’antica e potente razza oscura guidata da Malekith"
   },
   {
@@ -86,7 +86,7 @@ const movies = [
     phase: 2,
     saga: "Infinity Saga",
     type: "movie",
-    posterUrl: "/posters/capitanamerica_thewintersoldier.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/capitanamerica_thewintersoldier.jpg`,
     plot: "Cap scopre che il suo miglior amico è diventato un assassino controllato da HYDRA"
   },
   {
@@ -96,7 +96,7 @@ const movies = [
     phase: 2,
     saga: "Infinity Saga",
     type: "movie",
-    posterUrl: "/posters/guardianidellagalassia.jpg",
+   posterUrl: `${process.env.PUBLIC_URL}/posters/guardianidellagalassia.jpg`,
     plot: "Un gruppo di outsider si unisce per fermare un pericoloso artefatto cosmico"
   },
     {
@@ -106,7 +106,7 @@ const movies = [
     phase: 2,
     saga: "Infinity Saga",
     type: "movie",
-    posterUrl: "/posters/avengersageofultron.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/avengersageofultron.jpg`,
     plot: "I Vendicatori affrontano Ultron, un'intelligenza artificiale nata dal loro tentativo di proteggere il mondo"
   },
   {
@@ -116,7 +116,7 @@ const movies = [
     phase: 2,
     saga: "Infinity Saga",
     type: "movie",
-    posterUrl: "/posters/antman.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/antman.jpg`,
     plot: "Un ladro rimpicciolito acquisisce poteri straordinari e diventa un eroe in miniatura"
   },
   {
@@ -126,7 +126,7 @@ const movies = [
     phase: 3,
     saga: "Infinity Saga",
     type: "movie",
-    posterUrl: "/posters/captainamericacivilwar.jpg",
+   posterUrl: `${process.env.PUBLIC_URL}/posters/captainamericacivilwar.jpg`,
     plot: "I Vendicatori si spaccano per divergenze politiche, portando a scontro Captain America contro Iron Man"
   },
   {
@@ -136,7 +136,7 @@ const movies = [
     phase: 3,
     saga: "Infinity Saga",
     type: "movie",
-    posterUrl: "/posters/doctorstrange.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/doctorstrange.jpg`,
     plot: "Stephen Strange scopre il mondo delle arti mistiche dopo un incidente che gli cambia la vita"
   },
   {
@@ -146,7 +146,7 @@ const movies = [
     phase: 3,
     saga: "Infinity Saga",
     type: "movie",
-    posterUrl: "/posters/guardianidellagalassiavol2.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/guardianidellagalassiavol2.jpg`,
     plot: "La squadra affronta segreti familiari e una minaccia cosmica legata al padre di Peter"
   },
   {
@@ -156,7 +156,7 @@ const movies = [
     phase: 3,
     saga: "Infinity Saga",
     type: "movie",
-    posterUrl: "/posters/spidermanhomecoming.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/spidermanhomecoming.jpg`,
     plot: "Peter Parker cerca di bilanciare scuola, amicizie e vita da supereroe sotto la guida di Tony Stark"
   },
   {
@@ -166,7 +166,7 @@ const movies = [
     phase: 3,
     saga: "Infinity Saga",
     type: "movie",
-    posterUrl: "/posters/thorragnarok.jpg",
+     posterUrl: `${process.env.PUBLIC_URL}/posters/thorragnarok.jpg`,
     plot: "Thor combatte per salvare Asgard dall’apocalisse imminente con l’aiuto di Hulk"
   },
   {
@@ -176,7 +176,7 @@ const movies = [
     phase: 3,
     saga: "Infinity Saga",
     type: "movie",
-    posterUrl: "/posters/blackpanther.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/blackpanther.jpg`,
     plot: "Il re del Wakanda protegge il suo paese e il vibranio da un nemico interno"
   },
   {
@@ -186,7 +186,7 @@ const movies = [
     phase: 3,
     saga: "Infinity Saga",
     type: "movie",
-    posterUrl: "/posters/avengersinfinitywar.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/avengersinfinitywar.jpg`,
     plot: "Thanos raccoglie le Gemme dell’Infinito per spazzare via metà della vita nell’universo"
   },
   {
@@ -196,7 +196,7 @@ const movies = [
     phase: 3,
     saga: "Infinity Saga",
     type: "movie",
-    posterUrl: "/posters/antmanandthewasp.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/antmanandthewasp.jpg`,
     plot: "Scott Lang collabora con Wasp in una missione nel regno quantico per salvare Janet Van Dyne"
   },
     {
@@ -206,7 +206,7 @@ const movies = [
     phase: 3,
     saga: "Infinity Saga",
     type: "movie",
-    posterUrl: "/posters/captainmarvel.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/captainmarvel.jpg`,
     plot: "Ambientato negli anni ’90: Carol Danvers acquisisce poteri cosmici e diventa un’eroina interstellare"
   },
   {
@@ -216,7 +216,7 @@ const movies = [
     phase: 3,
     saga: "Infinity Saga",
     type: "movie",
-    posterUrl: "/posters/avengersendgame.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/avengersendgame.jpg`,
     plot: "I Vendicatori rimasti tentano di annullare lo schiocco di Thanos viaggiando nel tempo"
   },
   {
@@ -226,7 +226,7 @@ const movies = [
     phase: 3,
     saga: "Infinity Saga",
     type: "movie",
-    posterUrl: "/posters/spidermanfarfromhome.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/spidermanfarfromhome.jpg`,
     plot: "Peter Parker affronta minacce post‑Endgame mentre è in viaggio in Europa"
   },
   {
@@ -236,7 +236,7 @@ const movies = [
     phase: 4,
     saga: "Multiverse Saga",
     type: "movie",
-    posterUrl: "/posters/blackwidow.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/blackwidow.jpg`,
     plot: "Natasha Romanoff affronta il suo passato e una rete di spie oscure in fuga all’indomani di Civil War"
   },
   {
@@ -246,7 +246,7 @@ const movies = [
     phase: 4,
     saga: "Multiverse Saga",
     type: "movie",
-    posterUrl: "/posters/shangchi.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/shangchi.jpg`,
     plot: "Shang‑Chi confronta le aspettative familiari e diventa un maestro delle arti marziali"
   },
   {
@@ -256,7 +256,7 @@ const movies = [
     phase: 4,
     saga: "Multiverse Saga",
     type: "movie",
-    posterUrl: "/posters/eternals.jpeg",
+     posterUrl: `${process.env.PUBLIC_URL}/posters/eternals.jpeg`,
     plot: "Un antico gruppo di superumani si risveglia per proteggere l’umanità da uno scontro cosmico"
   },
   {
@@ -266,7 +266,7 @@ const movies = [
     phase: 4,
     saga: "Multiverse Saga",
     type: "movie",
-    posterUrl: "/posters/spidermannowayhome.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/spidermannowayhome.jpg`,
     plot: "Le identità multiple del multiverso convergono portando Spider-Men alternativi su Terra"
   },
   {
@@ -276,7 +276,7 @@ const movies = [
     phase: 4,
     saga: "Multiverse Saga",
     type: "movie",
-    posterUrl: "/posters/doctorstrangemultiverso.jpeg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/doctorstrangemultiverso.jpeg`,
     plot: "Strange naviga nel multiverso affrontando realtà distorte e minacce arcane"
   },
   {
@@ -286,7 +286,7 @@ const movies = [
     phase: 4,
     saga: "Multiverse Saga",
     type: "movie",
-    posterUrl: "/posters/thorloveandthunder.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/thorloveandthunder.jpg`,
     plot: "Thor affronta Gorr, il Dio macellatore, con il supporto di Jane Foster/Thunder"
   },
   {
@@ -296,7 +296,7 @@ const movies = [
     phase: 4,
     saga: "Multiverse Saga",
     type: "movie",
-    posterUrl: "/posters/blackpantherwakandaforever.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/blackpantherwakandaforever.jpg`,
     plot: "Wakanda affronta un nuovo equilibrio di potere dopo la morte di T’Challa"
   },
   {
@@ -306,7 +306,7 @@ const movies = [
     phase: 5,
     saga: "Multiverse Saga",
     type: "movie",
-    posterUrl: "/posters/antmanquantumania.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/antmanquantumania.jpg`,
     plot: "I protagonisti affrontano Kang il Conquistatore nel regno quantico"
   },
   {
@@ -316,7 +316,7 @@ const movies = [
     phase: 5,
     saga: "Multiverse Saga",
     type: "movie",
-    posterUrl: "/posters/guardianidellagalassiavol3.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/guardianidellagalassiavol3.jpg`,
     plot: "La squadra affronta vecchie minacce e cerca un nuovo scopo insieme"
   },
   {
@@ -326,7 +326,7 @@ const movies = [
     phase: 5,
     saga: "Multiverse Saga",
     type: "movie",
-    posterUrl: "/posters/themarvels.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/themarvels.jpg`,
     plot: "Captain Marvel, Ms. Marvel e Photon uniscono i loro poteri per affrontare una minaccia interstellare"
   },
   {
@@ -336,7 +336,7 @@ const movies = [
     phase: 5,
     saga: "Multiverse Saga",
     type: "movie",
-    posterUrl: "/posters/deadpoolwolverine.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/deadpoolwolverine.jpg`,
     plot: "Deadpool e Wolverine si uniscono in un caos esilarante tra universi"
   },
   {
@@ -346,7 +346,7 @@ const movies = [
     phase: 5,
     saga: "Multiverse Saga",
     type: "movie",
-    posterUrl: "/posters/captainamericabravenewworld.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/captainamericabravenewworld.jpg`,
     plot: "Steve Rogers adatta il suo codice morale a una nuova era globale"
   },
   {
@@ -356,7 +356,7 @@ const movies = [
     phase: 5,
     saga: "Multiverse Saga",
     type: "movie",
-    posterUrl: "/posters/thunderbolts.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/thunderbolts.jpg`,
     plot: "Un gruppo di anti‑eroi si unisce sotto controllo statale per missioni pericolose"
   },
   {
@@ -366,7 +366,7 @@ const movies = [
     phase: 6,
     saga: "Multiverse Saga",
     type: "movie",
-    posterUrl: "/posters/ifantasticiquattro.jpg",
+    posterUrl: `${process.env.PUBLIC_URL}/posters/ifantasticiquattro.jpg`,
     plot: "Nuovi eroi emergono mentre affrontano la minaccia di un’entità cosmica antica"
   }
 ];

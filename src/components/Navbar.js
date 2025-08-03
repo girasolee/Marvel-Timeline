@@ -7,7 +7,8 @@ const Navbar = () => {
     <nav className="navbar">
       <div className="logo-container">
         <Link to="/">
-          <img src="/images/logo.png" alt="Marvel Timeline Logo" className="logo-img" />
+          <img src={`${process.env.PUBLIC_URL}/images/logo.png`} alt="Marvel Timeline Logo" className="logo-img" />
+
         </Link>
       </div>
       <div className="nav-links">
